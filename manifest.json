@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "version": "2026.12.06",
+  "date": "06.12.2026",
+  "minApp": "1.0.0",
+  "totalBytes": 313423,
+  "files": [
+    {
+      "id": "core",
+      "label": "Rīcības plāni, sodi, veidnes, mācības",
+      "url": "core.json",
+      "bytes": 206943,
+      "sha256": "4ce9bf30ecba5d0d8fee9a2cddc819c32a190e12e161f8d6a52a3b42613452e1"
+    },
+    {
+      "id": "law-KL",
+      "label": "Krimināllikums",
+      "url": "law-KL.json",
+      "bytes": 41022,
+      "sha256": "c23da256880c88ad8db1b239b19d9b13180cea1735b567e4acf2ea16f849e840"
+    },
+    {
+      "id": "law-KPL",
+      "label": "Kriminālprocesa likums",
+      "url": "law-KPL.json",
+      "bytes": 11515,
+      "sha256": "06cc2bfeacece8deefc9e6a47634be22aa613c9c5e4003952bcf78041c1bb0ca"
+    },
+    {
+      "id": "law-AAL",
+      "label": "Administratīvās atbildības likums",
+      "url": "law-AAL.json",
+      "bytes": 2777,
+      "sha256": "c9f48bb2143f3f8a91b880e4bf5843cf9786d9dd211fc3e20d6d83a15f82c73e"
+    },
+    {
+      "id": "law-CSL",
+      "label": "Ceļu satiksmes likums",
+      "url": "law-CSL.json",
+      "bytes": 10859,
+      "sha256": "47121d85444d1cdbcf25c79aa9e7901b336e51638be028d67e2c2fe36a3f6c87"
+    },
+    {
+      "id": "law-CSN",
+      "label": "Ceļu satiksmes noteikumi",
+      "url": "law-CSN.json",
+      "bytes": 4704,
+      "sha256": "8c1345efd7d2204bf71663197da9a567b524e70c5e066dc35c6bd0218e6d3a09"
+    },
+    {
+      "id": "law-PP",
+      "label": "Likums “Par policiju”",
+      "url": "law-PP.json",
+      "bytes": 35603,
+      "sha256": "84f690f5c204ea28cfa26e34fc9bbbac2a285a3374c521d958bbeb8ae4783d77"
+    }
+  ]
+}
