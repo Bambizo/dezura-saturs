@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "version": "2026.12.06",
-  "date": "06.12.2026",
+  "version": "2026.12.08",
+  "date": "07.12.2026",
   "minApp": "1.0.0",
-  "totalBytes": 313423,
+  "totalBytes": 422372,
   "files": [
     {
       "id": "core",
       "label": "Rīcības plāni, sodi, veidnes, mācības",
       "url": "core.json",
-      "bytes": 206943,
-      "sha256": "4ce9bf30ecba5d0d8fee9a2cddc819c32a190e12e161f8d6a52a3b42613452e1"
+      "bytes": 274183,
+      "sha256": "a597a18265117ee9fd09f3bae065f12f8647d68c721bd68749bc917ffe5a0fe9"
     },
     {
       "id": "law-KL",
       "label": "Krimināllikums",
       "url": "law-KL.json",
-      "bytes": 41022,
-      "sha256": "c23da256880c88ad8db1b239b19d9b13180cea1735b567e4acf2ea16f849e840"
+      "bytes": 42497,
+      "sha256": "eab7679c96af47a0a101db848ac0319f936ac4abef439e355a3a921beff228e4"
     },
     {
       "id": "law-KPL",
@@ -30,8 +30,8 @@
       "id": "law-AAL",
       "label": "Administratīvās atbildības likums",
       "url": "law-AAL.json",
-      "bytes": 2777,
-      "sha256": "c9f48bb2143f3f8a91b880e4bf5843cf9786d9dd211fc3e20d6d83a15f82c73e"
+      "bytes": 27331,
+      "sha256": "22380eb44281ef9930aae058d6e74d44036c84a64379374c7ab2381fe115fe59"
     },
     {
       "id": "law-CSL",
@@ -53,6 +53,13 @@
       "url": "law-PP.json",
       "bytes": 35603,
       "sha256": "84f690f5c204ea28cfa26e34fc9bbbac2a285a3374c521d958bbeb8ae4783d77"
+    },
+    {
+      "id": "law-ASL",
+      "label": "Administratīvo sodu likums par pārkāpumiem pārvaldes, sabiedriskās kārtības un valsts valodas lietošanas jomā",
+      "url": "law-ASL.json",
+      "bytes": 15680,
+      "sha256": "ac734240c99a3b2fad85f6c6d1ee75bdab471c178a81cadecd141167aac4421a"
     }
   ]
 }
