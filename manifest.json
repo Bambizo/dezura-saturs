@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "version": "2026.12.08",
+  "version": "2026.12.11",
   "date": "07.12.2026",
   "minApp": "1.0.0",
-  "totalBytes": 422372,
+  "totalBytes": 431399,
   "files": [
     {
       "id": "core",
       "label": "Rīcības plāni, sodi, veidnes, mācības",
       "url": "core.json",
-      "bytes": 274183,
-      "sha256": "a597a18265117ee9fd09f3bae065f12f8647d68c721bd68749bc917ffe5a0fe9"
+      "bytes": 283210,
+      "sha256": "c75a94d7330ab5f721426990fd8755ef1ee369073127a6c2fa7d761ec26fad8d"
     },
     {
       "id": "law-KL",
